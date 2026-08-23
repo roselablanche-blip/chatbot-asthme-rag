@@ -1,0 +1,11 @@
+# Fichiers de secrets et clés API (NE JAMAIS PUBLIER SUR GITHUB)
+.env
+.streamlit/secrets.toml
+
+# Base de données vectorielle locale temporaire
+chroma_db/
+
+# Fichiers temporaires et de cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
